@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="Author" content="Jeremiah Monday">
+    <meta name="Description" content="The little Taco shop">
+    <title>The Little Taco Shop</title>
+    <link rel="stylesheet" href="main.css">
+</head>
+
+    <body>
+        <header>
+             <nav>
+                <ul>
+                    <li>
+                        <a href="/">About <abbr title="Little Taco Shop"> LTS</abbr></a>
+                        </li>
+                    <li>
+                        <a href="/">Menu</a>
+                    </li>
+                    <li>
+                         <a href="/hours.html">Store Hours</a>
+                    </li>
+                    <li>
+                         <a href="/order.html">Order Now</a>
+                    </li>
+                     <li>
+                        <a href="/">Back to Home</a>
+                    </li>
+                </ul>
+            </nav>
+            <h1>Contact Us</h1>
+           
+        </header>   
+        
+        <main>
+            <!--Our content goes in here-->
+             <img src="image.png/tacodish2.jpeg" text="The Little Taco Shop Logo" alt="The Little Taco Shop Logo">
+            <figcaption>Creamy Taco</figcaption>
+            <br>
+            <form action="https://httpbin.org/get" method="get"></form>
+            <fieldset>
+                <legend>Personal Info</legend>
+                <p>
+                    <label for="FirstName">FirstName:</label>
+                    <input type="text" id="FirstName" placeholder="name" required>
+                </p>
+                <p>
+                    <label for="LastName">LastName:</label>
+                    <input type="text" id="LastName" placeholder="name">
+                </p>
+                <p>
+                    <label for="Email">Email:</label>
+                    <input type="text" id="Email" placeholder="Sample@gmail.com">
+                </p>
+                <p>
+                    <label for="Phone">Phone:</label>
+                    <input type="tel" id="Phone" placeholder="555-555-5555" pattern="(0-9){3}-(0-9){3}-(0-9){4}">
+                </p>
+            </fieldset> 
+            <br>
+            <fieldset>
+                <legend>Contact Us Via Email/Phone</legend>
+                <p>
+                    <ul>
+                        <li>
+                            contact us at <a href="mailto:tacoshop@gmail.com">our email</a>
+                        </li>
+                        <li>
+                             dial us at <a href="tel:520-576-4711">our phone</a>
+                        </li>
+                    </ul>
+                </p>
+            </fieldset>
+            <br>
+            <fieldset>
+                <legend>Send A Note</legend>
+                <p>
+                    <label for="Message">Message</label>
+                    <textarea name="Message" id="Message" placeholder="write your message here" cols="10" rows="5"></textarea>
+                </p>
+            </fieldset>
+        </main>
+        <footer>
+            <p>&lt;copyright @little taco shop &gt;</p>
+            <img src="image.png/tacochef.jpeg" alt="Taco Logo" width="100" height="150">
+        </footer>
+    </body>
+</html>
